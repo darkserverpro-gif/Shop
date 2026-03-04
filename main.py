@@ -24,7 +24,7 @@ async def load_extensions():
 @bot.event
 async def on_ready():
     await load_extensions()
-    await bot.tree.sync()
+    await bot.tree.sync(guild=discord.Object(id=1473505767788380260))
     print(f"✅ {bot.user} est en ligne !")
     print(f"   Serveurs : {len(bot.guilds)}")
     activity = discord.Activity(type=discord.ActivityType.watching, name="🛒 Shop Ouvert")
