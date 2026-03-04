@@ -46,7 +46,9 @@ async def load_extensions():
 @bot.event
 async def on_ready():
     await load_extensions()
-    synced = await bot.tree.sync(guild=discord.Object(id=1473505767788380260))
+    guild = discord.Object(id=1473505767788380260)
+    bot.tree.copy_global_to(guild=guild)
+    synced = await bot.tree.sync(guild=guild)
     print(f"✅ {bot.user} est en ligne !")
     print(f"   Serveurs : {len(bot.guilds)}")
     print(f"   Commandes sync : {len(synced)}")
