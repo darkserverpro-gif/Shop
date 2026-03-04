@@ -37,7 +37,11 @@ bot.config = config
 # ─── Load Cogs ────────────────────────────────────────────────────────────────
 async def load_extensions():
     for ext in ["cogs.shop", "cogs.admin", "cogs.tickets", "cogs.history"]:
-        await bot.load_extension(ext)
+        try:
+            await bot.load_extension(ext)
+            print(f"   ✅ {ext} chargé")
+        except Exception as e:
+            print(f"   ❌ {ext} erreur : {e}")
 
 @bot.event
 async def on_ready():
