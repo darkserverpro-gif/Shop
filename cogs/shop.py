@@ -4,9 +4,10 @@ from discord import app_commands
 from discord.ui import View, Button, Select
 
 PAYMENT_INFO = {
-    "btc":    "bc1qn6rqxrmjux0qqmkcyekjffhutzlrf9fd2sqcat",
-    "ltc":    "Lf65uRYmizTtV64Sx2DDAzHNMMLg29c7Qo",
+    "btc":    "bc1qwfa9ruahw05va09k0cffhhdspurxg2t6wyw3gu",
+    "ltc":    "ltc1q834ftkf59qssmvpv4vtzup2sgc9zu24qxms5pa",
     "eth":    "0x4D6eE37b09731e86722AbFC8d46a4c358883242C",
+    "xmr":    "49yTTCtgmAXivwbVwRucsm4a4k5Wo9NRMgGg2zupGVNxFsrfS8WXscLSsnjKBDTXDqGNgauJirwwr7DZuFy1LGVeJk99zS4",
 }
 
 C = {
