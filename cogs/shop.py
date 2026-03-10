@@ -317,6 +317,9 @@ class PaymentView(View):
     @discord.ui.button(label="🪙 Litecoin", style=discord.ButtonStyle.grey)
     async def ltc(self, i, b):    await self._pay(i, "Litecoin", PAYMENT_INFO["ltc"])
 
+    @discord.ui.button(label="🟠 Monero", style=discord.ButtonStyle.grey)
+    async def ltc(self, i, b):    await self._pay(i, "Monero", PAYMENT_INFO["xmr"])
+
     @discord.ui.button(label="⧫ Ethereum", style=discord.ButtonStyle.grey)
     async def eth(self, i, b):    await self._pay(i, "Ethereum", PAYMENT_INFO["eth"])
 
